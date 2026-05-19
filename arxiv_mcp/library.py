@@ -51,8 +51,7 @@ CREATE VIRTUAL TABLE IF NOT EXISTS papers_fts USING fts5(
     arxiv_id UNINDEXED,
     title,
     summary,
-    notes,
-    content=''
+    notes
 );
 
 CREATE INDEX IF NOT EXISTS tags_tag_idx ON tags(tag);
