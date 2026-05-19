@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "arxiv": {
+      "command": "mcp-arxiv",
+      "args": ["serve"],
+      "env": {
+        "ARXIV_MCP_CACHE_DIR": "/Users/you/.arxiv-mcp/cache",
+        "ARXIV_MCP_LIBRARY_DB": "/Users/you/.arxiv-mcp/library.db"
+      }
+    }
+  }
+}
